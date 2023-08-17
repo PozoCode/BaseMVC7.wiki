@@ -1,5 +1,3 @@
-# Este apartado registra los pasos a seguir para subir un proyecto a GIT
-
 ## Crear .gitignore
 
 Este archivo evitará subir archivos innecesarios al repositorio. Esto evita tener archivos basura.
