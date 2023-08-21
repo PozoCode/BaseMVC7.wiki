@@ -27,3 +27,5 @@ Cada método está relacionado a un archivo cshtml, por ejemplo, en el caso de I
 Views => Home => Index.cshtml
 
 ![image](https://github.com/PozoCode/BaseMVC7/assets/35204280/d0042d1c-db43-4d8b-852b-654fb77beeee)
+
+## Mostrar datos en una vista
